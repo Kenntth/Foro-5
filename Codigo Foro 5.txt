@@ -1,0 +1,83 @@
+% Compilar con XeLaTeX o LuaLaTeX en Overleaf
+\documentclass[letterpaper,12pt]{article}
+
+
+
+\usepackage[spanish]{babel}
+\usepackage{geometry}
+\geometry{left=2.4cm,right=2.4cm,top=2.4cm,bottom=2.4cm}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\begin{document}
+
+\begin{center}
+  \textbf{\MakeUppercase{IMPULSADORES DEL CAMBIO DIGITAL}}
+  
+  \vspace{0.4cm}
+  \textit{K. A. Marroquin Abal}\\
+  7690-21-3512  Universidad Mariano Galvez de Guatemala\\
+  Sminario de tecnologias de Informacion\\
+  \textit{kmarroquina10@miumg.edu.gt}
+\end{center}
+
+\vspace{0.3cm}
+
+\noindent\textbf{Resumen:}\\
+En el siguiente artículo identifica y analiza impulsadores contemporáneos del cambio digital con énfasis en factores que afectan: dinero móvil y remesas digitales, digitalización de la economía informal, despliegue de redes móviles en zonas rurales, políticas regulatorias y nuevas prácticas empresariales en agro y microempresas. Se proponen observaciones concretas sobre cómo estos factores interactúan en contextos locales y se incluyen recomendaciones operativas para actores académicos y gestores públicos. El estudio se basa en fuentes recientes y en un enfoque aplicado al tejido productivo guatemalteco. (165 palabras)
+
+\noindent\textbf{Palabras claves:}\\
+impulsores digitales, remesas digitales, economía informal, redes móviles, Guatemala
+
+\vspace{0.3cm}
+\noindent\textbf{Desarrollo del tema:}\\
+
+En Guatemala, el cambio digital no es causado por una sola fuerza sino por la confluencia de actores económicos, tecnológicos y sociales. Más allá de los clásicos impulsores (banda ancha y capacidades empresariales), sugiero prestar atención a cinco motores menos obvios pero decisivos para nuestro contexto: (1) la conversión de remesas hacia canales digitales y su efecto multiplicador; (2) la digitalización gradual de la economía informal; (3) la penetración móvil como infraestructura de acceso primario; (4) los modelos de negocio 'last-mile' adaptados al agro y microempresa; y (5) la interacción entre normas regulatorias y soluciones privadas.
+
+\medskip
+\noindent\textbf{1. Remesas digitales como palanca de inclusión y demanda}\\
+Las remesas familiares en Guatemala constituyen no solo flujo de ingreso sino una fuente de demanda por servicios digitales. Cuando los receptores prefieren canales digitales (billeteras, pagos QR), se genera un efecto de estímulo hacia servicios financieros móviles, comercios que aceptan pago electrónico y microahorro programado. Para Guatemala, donde los ingresos por remesas mantienen relevancia macroeconómica, la conversión gradual de estos flujos a canales digitales puede acelerar adopciones locales y permitir la aparición de nuevos productos financieros para hogares rurales.
+
+\medskip
+\noindent\textbf{2. Digitalización de la economía informal: tractores y frenos}\\
+La informalidad guatemalteca —vendedores ambulantes, talleres familiares, microtaxis— tiende a resistirse a soluciones complejas, pero responde bien a tecnologías sencillas: cobrar con código QR, recibir pedidos por WhatsApp y conservar registros contables mínimos en plantillas móviles. Esta micro-transformación produce externalidades positivas (trazabilidad, acceso a crédito básico) pero también exige diseño de UX muy local y estrategias de precio que reconozcan márgenes ajustados.
+
+\medskip
+\noindent\textbf{3. Penetración móvil como infraestructura de acceso primaria}\\
+En muchas regiones del país, la conexión fija es secundaria; el celular es la puerta de entrada a la web y a servicios financieros digitales. Esto transforma la arquitectura de soluciones: priorizar aplicaciones ligeras, pagos sin cuentas bancarias completas y procesos de verificación remota. La cobertura móvil actúa así como infraestructura crítica que convierte cualquier iniciativa digital en viable o inviable según la latencia y la estabilidad local.
+
+\medskip
+\noindent\textbf{4. Modelos para microempresas}\\
+Los impulsadores más efectivos combinan tecnología con logística local. Por ejemplo, plataformas que integran pronóstico climático simple, registro de lotes y canales de venta directa reducen intermediarios. En la práctica guatemalteca, la adopción se acelera cuando estas plataformas ofrecen beneficios financieros inmediatos (pagos anticipados, descuentos por volumen) y se articulan con cooperativas o cámaras locales.
+
+\medskip
+\noindent\textbf{5. Regulación y colaboración público-privada}\\
+La regulación puede ser un habilitador —por ejemplo, normas que faciliten la interoperabilidad de billeteras— o un freno, si exige barreras de cumplimiento imposibles para microemprendedores. Modelos regulatorios experimentales (sandbox regulatorio) y acuerdos entre gobiernos locales, empresas de telecom y ONG han mostrado ser más efectivos para escalar soluciones en mercados emergentes.
+
+\medskip
+\noindent\textbf{Sinergias y riesgos}\\
+La interacción de estos impulsores produce sinergias: remesas digitales demandan puntos de pago móviles; los puntos de pago impulsan la formalización parcial de comerciantes; la formalización facilita acceso a microcrédito y, a su vez, permite inversión en conectividad. Entre los riesgos están la brecha digital urbano-rural, la baja alfabetización financiera y los modelos de negocio que no respetan la estacionalidad agrícola.
+
+\vspace{0.3cm}
+\noindent\textbf{Observaciones y comentarios:}\\
+Las soluciones digitales que funcionen en Guatemala combinan simplicidad técnica con fuerte anclaje local: alianzas con asociaciones de microempresarios, formación presencial breve y modelos de incentivos que generen beneficios tangibles en las primeras semanas. Además, priorizar la medición de impacto (registros básicos de ventas y acceso a servicios) facilitará iteraciones rápidas.
+
+\vspace{0.3cm}
+\noindent\textbf{Conclusiones:}\\
+1. La transformación digital en Guatemala está impulsada hoy por flujos prácticos y cotidianos (remesas digitales y pagos móviles) más que por iniciativas aisladas de infraestructura.\\
+2. La economía informal y el sector agro representan vectores de adopción de gran alcance si se usan soluciones de bajo umbral tecnológico.\\
+3. La cobertura móvil determina la viabilidad técnica; las estrategias deben optimizar para dispositivos y redes móviles.\\
+4. Políticas regulatorias flexibles y pilotos público-privados son esenciales para permitir escalamientos sostenibles.\\
+5. Medir efectos en términos de inclusión financiera y mejora de ingresos locales debe ser requisito para todo proyecto digital.
+
+\vspace{0.3cm}
+\noindent\textbf{Bibliografía:}\\
+\begin{enumerate}
+  \item Kepios / DataReportal. \textit{Digital 2025: Guatemala — insights sobre usuarios y penetración de Internet}. Consultado en 2025. 
+  \item International Telecommunication Union (ITU). \textit{Country profile: Guatemala — datos de infraestructura y cobertura móvil}. 2022-2023. 
+  \item Mastercard / Payment studies. \textit{The future of remittances in Latin America — digital remittances y tendencias}. 2024. 
+  \item Millicom (Tigo). Reportes sobre Tigo Money y servicios móviles en Guatemala. 2023-2024. 
+  \item Artículos y reportes nacionales sobre remesas y economía local (2023-2025). 
+\end{enumerate}
+
+\end{document}
